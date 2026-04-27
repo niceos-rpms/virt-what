@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://people.redhat.com/~rjones/virt-what/files/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "virt-what",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "virt-what"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aa81c7ec4aacb574267b7cb778cbcd0399a59557831fd3173cddc96700739c63"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d5037ac66ea3f8175fddf2d3876f27ca9c1d003868626eedce290eaca5b08d95"
+        }
+      ],
+      "purl": "pkg:rpm/virt-what@1.27-1",
+      "type": "library",
+      "version": "1.27-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d4d9bd9d4ae59095597443fac663495315c7eb4330b872aa5f062df38ac69bf1"
+        }
+      ],
+      "name": "virt-what_1.27.orig.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://deb.debian.org/debian/pool/main/v/virt-what/virt-what_1.27.orig.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "virt-what_1.27.orig.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://people.redhat.com/~rjones/virt-what/files/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "virt-what",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "virt-what"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "aa81c7ec4aacb574267b7cb778cbcd0399a59557831fd3173cddc96700739c63"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d5037ac66ea3f8175fddf2d3876f27ca9c1d003868626eedce290eaca5b08d95"
+        }
+      ],
+      "purl": "pkg:rpm/virt-what@1.27-1",
+      "type": "library",
+      "version": "1.27-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:virt-what:virt-what:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/virt-what@1.27-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d5037ac66ea3f8175fddf2d3876f27ca9c1d003868626eedce290eaca5b08d95",
+  "metadata_format": 2,
+  "package_dir": "virt-what",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/virt-what.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "virt-what_1.27.orig.tar.gz",
+        "gost12": "e3ed966aa2dd0d1454d859afc2a50f83380a322715a80aad65c8c879b6320dc2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "virt-what_1.27.orig.tar.gz",
+        "remote_url": "http://deb.debian.org/debian/pool/main/v/virt-what/virt-what_1.27.orig.tar.gz",
+        "sha256": "d4d9bd9d4ae59095597443fac663495315c7eb4330b872aa5f062df38ac69bf1",
+        "size": 575230,
+        "token": "http://deb.debian.org/debian/pool/main/v/virt-what/virt-what_1.27.orig.tar.gz",
+        "wanted": "virt-what_1.27.orig.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.27-1",
+    "gost12": "8e5b96672a19c57cdcccab4d30c7d269c51133aa48cfd885610e0ce6ea1b70d8",
+    "license": "GPL-2.0-only",
+    "name_tag": "virt-what",
+    "preprocessed_sha256": "607646b285a561e1fb59aa50db36bf7d43097b4251f05d730648fb202026bf73",
+    "release": "1",
+    "sha256": "aa81c7ec4aacb574267b7cb778cbcd0399a59557831fd3173cddc96700739c63",
+    "summary": "Detects the type of virtualization being used on the host",
+    "url": "https://people.redhat.com/~rjones/virt-what/files/",
+    "version": "1.27"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "deb.debian.org",
+      "people.redhat.com"
+    ]
+  }
+}

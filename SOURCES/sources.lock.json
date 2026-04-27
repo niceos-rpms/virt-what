@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "virt-what_1.27.orig.tar.gz",
+      "gost12": "e3ed966aa2dd0d1454d859afc2a50f83380a322715a80aad65c8c879b6320dc2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "virt-what_1.27.orig.tar.gz",
+      "remote_url": "http://deb.debian.org/debian/pool/main/v/virt-what/virt-what_1.27.orig.tar.gz",
+      "sha256": "d4d9bd9d4ae59095597443fac663495315c7eb4330b872aa5f062df38ac69bf1",
+      "size": 575230,
+      "token": "http://deb.debian.org/debian/pool/main/v/virt-what/virt-what_1.27.orig.tar.gz",
+      "wanted": "virt-what_1.27.orig.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "virt-what",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.27-1",
+    "name": "virt-what",
+    "release": "1",
+    "version": "1.27"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "virt-what.spec",
+    "gost12": "8e5b96672a19c57cdcccab4d30c7d269c51133aa48cfd885610e0ce6ea1b70d8",
+    "preprocessed_sha256": "607646b285a561e1fb59aa50db36bf7d43097b4251f05d730648fb202026bf73",
+    "sha256": "aa81c7ec4aacb574267b7cb778cbcd0399a59557831fd3173cddc96700739c63"
+  }
+}
